@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "Answer Set Programming with Clingo: A Short Hands-On Course"
+message: "If you use these materials, please cite them using the metadata below."
+type: software
+authors:
+  - family-names: Hentabli
+    given-names: Hamza
+    orcid: "https://orcid.org/0000-0002-9530-2815"
+repository-code: "https://github.com/hentablihamza/asp-course"
+url: "https://github.com/hentablihamza/asp-course"
+abstract: >
+  A short introductory course in Answer Set Programming with Clingo
+  in 10 notebooks: the idea of an answer set, facts and rules, grounding
+  versus solving, choice rules and generate-and-test, integrity constraints,
+  variable safety, aggregates, optimization and the chromatic number,
+  negation as failure, and a modeling methodology with worked examples
+  (N-queens, Sudoku, exam timetabling). Taught to L3 computer science
+  students at the University of Medea, 2021-2023.
+keywords:
+  - answer set programming
+  - ASP
+  - clingo
+  - logic programming
+  - constraint programming
+  - graph colouring
+  - N-queens
+  - Sudoku
+  - timetabling
+  - tutorial
+date-released: "2026-12-05"
