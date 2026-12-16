@@ -114,10 +114,10 @@ docs/figures/       every figure in this README, drawn by the notebooks
 
 ### Related repositories
 
-- [classic-ai-course](https://github.com/hentablihamza/classic-ai-course) — classic artificial intelligence before deep learning (search, games, constraints, early learning)
-- [optimization-techniques-course](https://github.com/hentablihamza/optimization-techniques-course) — metaheuristics from scratch, with chemistry examples
-- [practical-nlp-course](https://github.com/hentablihamza/practical-nlp-course) — a hands-on course in classical natural language processing
-- [steganography-watermarking-course](https://github.com/hentablihamza/steganography-watermarking-course) — a short course in image steganography and digital watermarking
+- [classic-ai-course](https://github.com/hentablihamza/classic-ai-course), classic artificial intelligence before deep learning (search, games, constraints, early learning)
+- [optimization-techniques-course](https://github.com/hentablihamza/optimization-techniques-course), metaheuristics from scratch, with chemistry examples
+- [practical-nlp-course](https://github.com/hentablihamza/practical-nlp-course), a hands-on course in classical natural language processing
+- [steganography-watermarking-course](https://github.com/hentablihamza/steganography-watermarking-course), a short course in image steganography and digital watermarking
 
 ## Citation
 
